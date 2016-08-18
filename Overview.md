@@ -9,8 +9,10 @@ TBD
 Devopen provides RESTful APIs between front-end and back-end to support basic functions. There are three groups of RESTful APIs. They are responsible for different abstraction layers.
 
 - [Function Instances Management APIs](https://github.com/snlab/MapleIDE/wiki/Function-Instances-Management-APIs)
-    - Read state of function instances
+    - Read information of registered functions
     - Delete function
+    - Register a new function (*)
+    - Read state of function instances
     - Submit new function instance
     - Delete function instance
     - Update function instance (*)
