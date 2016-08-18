@@ -2,10 +2,10 @@ Devopen is an integration environment to develop and operate SDN based networks.
 
 ## The Devopen Philosophy ##
 
-Devopen is a platform-independent graphical system. There are two meanings about its platform-independent property.
+Devopen is a platform-independent graphical system. There are two meanings about its platform-independent feature.
 
 1. Devopen is web-based. So it can be deployed and used in any platform which supports web technology.
-2. Devopen is not attached on a given SDN controller (which makes it different with ODL DLUX and ONOS UI). It is portable and can be started independently. You can configure and connect to a SDN controller on the Devopen runtime without restart Devopen system, which also means Devopen can connect to multiple SDN controllers concurrently.
+2. Devopen is not attached on a given SDN controller (which makes it different from [ODL DLUX](https://wiki.opendaylight.org/view/OpenDaylight_dlux:Setup_and_Run) and [ONOS UI](https://wiki.onosproject.org/display/ONOS/The+ONOS+Web+GUI)). It is portable and can be started independently. You can configure and connect to a SDN controller on the Devopen runtime without restart Devopen system, which also means Devopen can connect to multiple SDN controllers concurrently.
 
 The core concept of Devopen is **life cycle**. Devopen hopes to support the complete life cycle of the development and operation in SDN environment. The life cycle will cover programming, testing, debugging, deploying and operating in different SDN environments.
 
