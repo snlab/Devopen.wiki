@@ -1,1 +1,1 @@
-Welcome to the MapleIDE wiki!
+Welcome to the Devopenet wiki!
