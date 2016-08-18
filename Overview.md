@@ -1,4 +1,4 @@
-Devopenet is an integration environment to develop and operate SDN based networks.
+Devopen is an integration environment to develop and operate SDN based networks.
 
 ## Overview of the Architecture
 
@@ -6,7 +6,7 @@ TBD
 
 ## Overview of RESTful APIs
 
-Devopenet provides RESTful APIs between front-end and back-end to support basic functions. There are three groups of RESTful APIs. They are responsible for different abstraction layers.
+Devopen provides RESTful APIs between front-end and back-end to support basic functions. There are three groups of RESTful APIs. They are responsible for different abstraction layers.
 
 - [Function Instances Management APIs](https://github.com/snlab/MapleIDE/wiki/Function-Instances-Management-APIs)
     - Read state of function instances
