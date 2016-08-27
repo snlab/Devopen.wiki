@@ -1,6 +1,8 @@
 Function Instances Management APIs
 ==================================
 
+## Function Management ##
+
 ### GET /fast/function ###
 
 **Description**
@@ -16,7 +18,7 @@ List\<Object\>.
 | `functionId` | uuid | The *uuid* of function. |
 | `function` | object\<function\> | The information of function. (Same as [this response](#get-fastfunctionuuid).) |
 
-### GET /fast/function/*\<uuid\>* ###
+### GET /fast/function/{uuid} ###
 
 **Description**
 
@@ -40,7 +42,7 @@ Object. (Parameter)
 | `type` | string | The data type of the parameter. |
 | `description` | string | (Optional) The description of the parameter. |
 
-### DELETE /fast/function/*\<uuid\>* ###
+### DELETE /fast/function/{uuid} ###
 
 **Description**
 
@@ -54,6 +56,8 @@ Object.
 | ---- | ---- | ----------- |
 | `success` | boolean | *true*, if delete the function successfully, else return *false*. |
 | `error` | string | (Optional) If error, return error message. |
+
+## Instance Management ##
 
 ### GET /fast/instance ###
 
@@ -70,7 +74,7 @@ List\<Object\>.
 | `instanceId` | uuid | The *uuid* of function instance. |
 | `instance` | object\<instance\> | The information of function instance. (Same as [this response](#get-fastinstanceuuid).) |
 
-### GET /fast/instance/*\<uuid\>* ###
+### GET /fast/instance/{uuid} ###
 
 **Description**
 
@@ -113,7 +117,7 @@ Object.
 | `instanceId` | uuid | Return the *uuid* of the submitted function instance. |
 | `error` | string | (Optional) If error, return error message. |
 
-### DELETE /fast/instance/*\<uuid\>* ###
+### DELETE /fast/instance/{uuid} ###
 
 **Description**
 
@@ -127,6 +131,8 @@ Object.
 | ---- | ---- | ----------- |
 | `success` | boolean | *true*, if delete the function instance successfully, else return *false*. |
 | `error` | string | (Optional) If error, return error message. |
+
+## Dependency Tracking ##
 
 ### GET /fast/dependency ###
 
@@ -149,6 +155,8 @@ Object. (Link)
 | ---- | ---- | ----------- |
 | source | uuid | The *uuid* of the source function instance. |
 | target | uuid | The *uuid* of the target function instance. |
+
+## Optional Feature ##
 
 ### POST /fast/function ###
 

@@ -1,6 +1,8 @@
 Maple Apps Management APIs
 ==================================
 
+## Application Management ##
+
 ### GET /maple/app ###
 
 **Description**
@@ -16,7 +18,7 @@ List\<Object\>.
 | `appId` | uuid | The *uuid* of maple application. |
 | `app` | object\<app\> | The information of maple application. (Same as [this response](#get-mapleappuuid).) |
 
-### GET /maple/app/*\<uuid\>* ###
+### GET /maple/app/{uuid} ###
 
 **Description**
 
@@ -59,7 +61,7 @@ Object.
 | `appId` | uuid | Return the *uuid* of the registered maple application. |
 | `error` | string | (Optional) If error, return error message. |
 
-### POST /maple/app/*\<uuid\>* ###
+### POST /maple/app/{uuid} ###
 
 **Description**
 
@@ -121,7 +123,7 @@ Object.
 | `success` | boolean | *true*, if empty the execution queue, else return *false*. |
 | `error` | string | (Optional) If error, return error message. |
 
-### DELETE /maple/app/*\<uuid\>* ###
+### DELETE /maple/app/{uuid} ###
 
 **Description**
 
@@ -135,6 +137,8 @@ Object.
 | ---- | ---- | ----------- |
 | `success` | boolean | *true*, if delete the maple application, else return *false*. |
 | `error` | string | (Optional) If error, return error message. |
+
+## Trace Tree Tracking ##
 
 ### GET /maple/tracetree ###
 
