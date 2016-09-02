@@ -18,6 +18,10 @@ DevOpen is based on [c9sdk](https://github.com/c9/core) currently. A bunch of Cl
 - [snlab.devopen.controller](https://github.com/snlab/snlab.devopen.controller)
 
     Provides several plugins to maintain the information of SDN controllers (only support OpenDaylight now).
+    
+- [snlab.devopen.server](https://github.com/snlab/snlab.devopen.server)
+
+    Provides plugins to start servers to host 1) controllers meta information; 2) controllers management ui;
 
 - [snlab.devopen.topoeditor](https://github.com/snlab/snlab.snlab.devopen.topoeditor)
 
