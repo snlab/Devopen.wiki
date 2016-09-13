@@ -134,11 +134,11 @@ Object.
 
 ## Dependency Tracking ##
 
-### GET /fast/dependency ###
+### GET /fast/precedence ###
 
 **Description**
 
-Get dependency graph of function instances.
+Get precedence graph of function instances.
 
 **Response**
 
@@ -147,14 +147,60 @@ Object.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | nodes | list\<uuid\> | The set of function instances' *uuid*. |
-| links | list\<link\> | The set of links. |
+| links | list\<precedence\> | The set of links. |
 
-Object. (Link)
+Object. (Precedence)
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | source | uuid | The *uuid* of the source function instance. |
 | target | uuid | The *uuid* of the target function instance. |
+
+### GET /fast/dataflow ###
+
+**Description**
+
+Get data flow graph of all function instances.
+
+**Response**
+
+Object.
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| nodes | list<dfnode> | The set of data flow nodes. |
+| links | list<dflink> | The set of data flow links. |
+
+Object. (DFNode)
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| id | string | The id of data flow node, uuid or xpath |
+| type | string | `instance` or `data`. |
+
+Object. (DFLink)
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| source | string | The id of source data flow node. |
+| target | string | The id of target data flow node. |
+
+### GET /fast/dataflow/{uuid} ###
+
+**Description**
+
+Get data flow graph of a given function instance.
+
+**Response**
+
+Object.
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| nodes | list<dfnode> | The set of data flow nodes. |
+| links | list<dflink> | The set of data flow links. |
+
+> **NOTE**: Maybe it can be simplified.
 
 ## Optional Feature ##
 
